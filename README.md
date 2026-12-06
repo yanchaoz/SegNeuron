@@ -7,6 +7,7 @@ Official implementation, datasets and trained models of "SegNeuron: 3D Neuron In
 ![GitHub forks](https://img.shields.io/github/forks/yanchaoz/SegNeuron?style=social)
 ![Visitors](https://visitor-badge.laobi.icu/badge?page_id=yanchaoz.SegNeuron)
 [![HuggingFace](https://img.shields.io/badge/🤗%20Dataset-EMNeuron-yellow)](https://huggingface.co/datasets/yanchaoz/EMNeuron)
+[![Hugging Face Model](https://img.shields.io/badge/🤗%20Model-SegNeuron-yellow)](https://huggingface.co/yanchaoz/SegNeuron)
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yanchaoz/SegNeuron/blob/main/SegNeuron_Colab_Inference.ipynb)
 
 The Colab notebook is the original self-contained demonstration with its own environment. For the maintained command-line workflow, use the installation and inference instructions below.
