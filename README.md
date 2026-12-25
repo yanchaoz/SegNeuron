@@ -14,15 +14,13 @@ The Colab notebook is the original self-contained demonstration with its own env
 
 
 > [!TIP]
-> **SegNeuron is now available as an Agent Skill in [EM-Skills](https://github.com/yanchaoz/EM-Skills).**
+> **Using SegNeuron with Codex?** Follow the [EM-Skills installation guide](https://github.com/yanchaoz/EM-Skills#install) for [`segneuron-inference`](https://github.com/yanchaoz/EM-Skills/blob/main/skills/segneuron-inference/SKILL.md). Start a new task with your volume path, axis order, and voxel spacing, then try:
 >
-> **EM-Skills** is a growing collection of reusable Agent Skills for EM analysis, currently including:
-> - 🧠 **Neuron Segmentation Skill** — SegNeuron-based neuron reconstruction
-> - 🧬 **Mitochondria Segmentation Skill** — MitoNet-based mitochondria segmentation
-> - 🎯 **Annotation Selection Skill** — informative region selection for efficient annotation
-> - 🎥 **EM Visualization Skill** — CloudVolume-based visualization and video generation
+> “Use `$segneuron-inference` on a small region. Compare `beta=0.25` and `beta=0.50` on the same slices and show potential merges and splits before I choose.”
 >
-> 👉 See **[EM-Skills](https://github.com/yanchaoz/EM-Skills)** for installation and usage. Contributions are welcome—feel free to submit issues, propose new EM Skills, or improve existing ones.
+> You can also [select regions for annotation](https://github.com/yanchaoz/EM-Skills/blob/main/skills/suggest-em-annotations/SKILL.md), [review existing labels](https://github.com/yanchaoz/EM-Skills/blob/main/skills/review-em-segmentation/SKILL.md), or [explore the reconstruction in Neuroglancer](https://github.com/yanchaoz/EM-Skills/blob/main/skills/cloudvolume-video/SKILL.md). The [full skill catalog](https://github.com/yanchaoz/EM-Skills#skills-at-a-glance) covers dataset discovery, serial section alignment, and mitochondrial segmentation with MitoNet.
+>
+> **Related projects:** [SL-SSNS](https://github.com/yanchaoz/SL-SSNS) for semi-supervised neuron segmentation and [OrgMIM](https://github.com/yanchaoz/OrgMIM) for organelle segmentation in volume EM.
 
 
 ## How does SegNeuron speed up neuron segmentation in EM volumes?
