@@ -16,13 +16,7 @@ The Colab notebook is the original self-contained demonstration with its own env
 > [!TIP]
 > **SegNeuron is now available as an Agent Skill in [EM-Skills](https://github.com/yanchaoz/EM-Skills).**
 >
-> **EM-Skills** is a growing collection of reusable Agent Skills for EM analysis, currently including:
-> - 🧠 **Neuron Segmentation Skill** — SegNeuron-based neuron reconstruction
-> - 🧬 **Mitochondria Segmentation Skill** — MitoNet-based mitochondria segmentation
-> - 🎯 **Annotation Selection Skill** — informative region selection for efficient annotation
-> - 🎥 **EM Visualization Skill** — CloudVolume-based visualization and video generation
->
-> 👉 See **[EM-Skills](https://github.com/yanchaoz/EM-Skills)** for installation and usage. Contributions are welcome—feel free to submit issues, propose new EM Skills, or improve existing ones.
+> **EM-Skills** is a growing collection of reusable Agent Skills for EM analysis. Contributions are welcome—feel free to submit issues, propose new EM Skills, or improve existing ones.
 
 
 ## How does SegNeuron speed up neuron segmentation in EM volumes?
